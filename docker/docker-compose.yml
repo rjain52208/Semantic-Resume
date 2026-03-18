@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: semantic-resume-api
+    ports:
+      - "8000:8000"
+    environment:
+      - MLFLOW_TRACKING_URI=http://host.docker.internal:5000
+      - MLFLOW_EXPERIMENT_NAME=semantic_resume_job_matching
+    volumes:
+      - ../data:/app/data
+      - ../outputs:/app/outputs
+

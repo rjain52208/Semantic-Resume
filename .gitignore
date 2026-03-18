@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+*.so
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# Local env/secrets
+.env
+*.pem
+*.key
+
+# Build / outputs that can be regenerated
+outputs/
+outputs/mlruns/
+mlruns/
+
+# Data artifacts (generated locally; keep templates/docs in repo)
+data/
+
+# Streamlit
+.streamlit/

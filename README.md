@@ -313,11 +313,5 @@ These queries tend to show the system’s strengths well in the Streamlit UI:
 - Retrieval quality is **best in representative domains** (analytics/BI, NLP/search/ML, security/monitoring) and may be weaker for domains not as strongly represented in the synthetic generator.
 - The reranker is intentionally lightweight (feature-based + simple model); it does not attempt to be a full production-grade learning-to-rank system.
 
-### Screenshot / demo placeholder
-
-- Add demo screenshots here:
-  - Streamlit demo UI (results + filters)
-  - FastAPI `/docs`
-  - Example MLflow run page (metrics + artifacts)
 
 
